@@ -1,0 +1,82 @@
+@import url('https://fonts.googleapis.com/css2?family=Great+Vibes&display=swap');
+.kabla {
+  font-family: "Great Vibes", cursive;
+  font-weight: 400;
+  color: #000 !important;
+  font-size: 2.5rem;
+  margin: 0;
+}
+.kablaa {
+  font-family: "Great Vibes", cursive;
+  font-weight: 50;
+  color: #000 !important;
+  font-size: 2.5;
+  margin: 0;
+}
+.navbar {
+  color: var(--bs-white);
+  
+  background: linear-gradient(to right, #E8E8B0,#b49451, #695426);
+  border-top: 0px solid #000;
+  border-bottom: 0px solid #000;
+}
+
+.logoTienda {
+  border-radius: 0%;
+  width: 70px;
+}
+
+.navbar-brand {
+  padding-right: 1%;
+}
+
+.navbar-nav {
+  color: var(--bs-white);
+  display: flex;
+  flex-basis: auto;
+  justify-content: center;
+  align-items: center;
+}
+
+.nav-link {
+  font-family: "Open Sans", sans-serif;
+  color: #000 !important;
+  border-radius: 20px;
+  font-size: 18px !important;
+  font-weight: 500 !important;
+}
+
+.nav-link:hover {
+  background: var(--bs-gray-200);
+  border-radius: 20px;
+}
+
+.navbar-collapse {
+  align-items: center;
+  justify-content: space-between;
+}
+
+.sticky-top {
+  opacity: 80%;
+}
+.botonHeaderCarrito {
+  position: relative;
+  background: transparent;
+  border: none;
+  cursor: pointer;
+}
+
+.contadorCarrito {
+  position: absolute;
+  top: 0;
+  right: 0;
+  background: #184E77;
+  color: #fff;
+  font-size: 12px;
+  border-radius: 50%;
+  min-width: 18px;
+  height: 18px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}

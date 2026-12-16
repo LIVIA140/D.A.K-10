@@ -1,0 +1,82 @@
+.puniquifier {
+  font-family: "Playwrite AU TAS", cursive;
+  font-optical-sizing: auto;
+  font-style: normal;
+  color: #000000;
+  text-align: center;
+  margin: 30px 0;
+}
+
+/* Contenedor general para dar margen a los costados */
+.container-regiones {
+  padding: 0 40px;
+}
+
+/* Contenedor relativo para posicionar la píldora blanca sobre la imagen */
+.tarjeta-danza {
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden;
+  border-radius: 20px; /* Bordes redondeados de los cuadros principales */
+}
+
+/* Estilos de las imágenes */
+.img-home {
+  transition: all 0.8s ease 0s;
+
+  /* Forzamos a que midan exactamente lo mismo */
+  width: 100% !important;
+  height: 250px !important; /* Puedes cambiar 250px por el alto que más te guste */
+
+  /* Evita que las fotos se aplasten o se estiren feo */
+  object-fit: cover !important;
+
+  border-radius: 20px;
+}
+
+/* Animación hover modificada para que mantenga un look estético */
+.img-home:hover {
+  box-shadow: 0px 0px 15px 5px #ec731e;
+  transform: scale(
+    1.05
+  ); /* Efecto de acercamiento suave en vez de rotar por completo */
+  cursor: pointer;
+}
+
+/* El botón ovalado blanco (Píldora) que está en medio de la foto */
+.etiqueta-region {
+  position: absolute;
+  background-color: #030303; /* Color crema/blanco idéntico al de tu diseño */
+  color: #ffffff;
+  font-family: "Arial", sans-serif;
+  font-weight: bold;
+  font-size: 1rem;
+  letter-spacing: 1px;
+  padding: 10px 25px;
+  border-radius: 50px; /* Hace que tenga forma de píldora oblonga */
+  box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.3);
+  pointer-events: none; /* Permite hacer clic a través del texto */
+  text-transform: uppercase;
+}
+
+/* Estilos del Link */
+.enlace-region {
+  text-decoration: none;
+  display: block;
+}
+@media (max-width: 768px) {
+  .grilla-botones-danzas {
+    grid-template-columns: repeat(2, 1fr); /* 2 columnas en tablets */
+  }
+  .boton-regresar-home {
+    font-size: 1.3rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .grilla-botones-danzas {
+    grid-template-columns: 1fr; /* 1 columna en celulares verticales */
+  }
+}

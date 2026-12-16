@@ -1,0 +1,387 @@
+@import url('https://fonts.googleapis.com/css2?family=Aguafina+Script&display=swap');
+
+
+button {
+  font: inherit;
+  cursor: pointer;
+}
+
+button:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
+
+.tienda {
+  width: 100%;
+  margin: 0 auto;
+  font-family: "Aguafina Script", cursive;
+  padding: 28px 20px 50px;
+  height: 100%;
+  background: #a1833cb6;
+}
+
+.encabezado {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  padding-bottom: 25px;
+  border-bottom: 1px solid #e4e0db;
+}
+
+.encabezado h1 {
+  margin: 0 0 8px;
+  font-size: 32px;
+}
+
+.encabezado p {
+  margin: 0;
+  color: #2B2B26;
+}
+
+.resumen-carrito {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 7px;
+}
+
+.catalogo {
+  padding-top: 20px;
+}
+
+.catalogo h2,
+.seccion-carrito h2 {
+  margin-bottom: 22px;
+}
+
+.productos-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 22px;
+}
+
+.tarjeta-producto {
+  overflow: hidden;
+  background: #e8e8af;
+  border: 1px solid #292929;
+  border-radius: 12px;
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+}
+
+.contenedor-imagen {
+  height: 290px;
+  background: #f0eeeb;
+}
+
+.contenedor-imagen img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.informacion-producto {
+  padding: 18px;
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+
+.informacion-producto h3 {
+  margin: 0 0 10px;
+  font-size: 19px;
+}
+
+.precio {
+  margin: 0 0 12px;
+  font-size: 21px;
+  font-weight: bold;
+  margin-top: auto;
+}
+
+.stock {
+  color: black;
+  font-weight: bolder;
+  font-size: 16px;
+}
+.genero{
+    margin-top: auto;
+    color: black;
+    font-weight: bolder;
+    font-size: 16px;
+}
+
+.boton-principal {
+  width: 100%;
+  padding: 12px 16px;
+  color: white;
+  background: #292929;
+  border: none;
+  border-radius: 7px;
+  transition: background 0.2s;
+  margin-top: 10px;
+}
+
+.boton-principal:hover:not(:disabled) {
+  background: #4b4b4b;
+}
+
+/* Ventana de detalles */
+
+.fondo-modal {
+  position: fixed;
+  inset: 0;
+  z-index: 1100;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow-y: auto;
+  padding: 20px;
+  background: rgb(0 0 0 / 55%);
+}
+
+.modal-producto {
+  position: relative;
+  width: min(850px, 100%);
+  max-height: 90vh;
+  overflow-y: auto;
+  background: white;
+  border-radius: 14px;
+}
+.cerrar-modal {
+  position: absolute;
+  top: 10px;
+  right: 14px;
+  z-index: 2;
+  width: 38px;
+  height: 38px;
+  font-size: 30px;
+  line-height: 1;
+  background: white;
+  border: 1px solid #ddd;
+  border-radius: 50%;
+}
+
+.modal-contenido {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 28px;
+  padding: 30px;
+}
+
+.modal-imagen {
+  min-height: 360px;
+  background: #5c3c0c;
+  border-radius: 10px;
+}
+
+.modal-imagen img {
+  width: 100%;
+  height: 100%;
+  min-height: 360px;
+  object-fit: contain;
+}
+
+.modal-detalles {
+  padding-top: 12px;
+}
+
+.modal-detalles h2 {
+  margin: 0 35px 14px 0;
+  font-size: 26px;
+}
+
+.modal-precio {
+  font-size: 25px;
+}
+
+.seccion-opcion {
+  margin-top: 22px;
+}
+
+.seccion-opcion h3 {
+  margin: 0 0 12px;
+  font-size: 15px;
+}
+
+.opciones-colores,
+.opciones-tallas {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+}
+
+.boton-color {
+  width: 34px;
+  height: 34px;
+  border: 2px solid #ddd;
+  border-radius: 50%;
+}
+
+.boton-color.seleccionado {
+  outline: 2px solid #292929;
+  outline-offset: 3px;
+}
+
+.boton-talla {
+  min-width: 43px;
+  padding: 10px 12px;
+  background: white;
+  border: 1px solid #d4d0cb;
+  border-radius: 6px;
+}
+
+.boton-talla.seleccionado {
+  color: white;
+  background: #292929;
+  border-color: #292929;
+}
+
+.color-unico {
+  margin-top: 20px;
+  color: #555;
+}
+
+.contador {
+  display: inline-flex;
+  align-items: center;
+  gap: 20px;
+  padding: 5px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+}
+
+.contador button {
+  width: 32px;
+  height: 32px;
+  font-size: 20px;
+  background: #f3f1ee;
+  border: none;
+  border-radius: 5px;
+}
+
+.contador span {
+  min-width: 20px;
+  text-align: center;
+}
+
+.boton-agregar {
+  margin-top: 25px;
+}
+
+/* Carrito */
+
+.seccion-carrito {
+  margin-top: 55px;
+  padding-top: 25px;
+  border-top: 1px solid #e4e0db;
+}
+
+.carrito-vacio {
+  color: #777;
+}
+
+.lista-carrito {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.item-carrito {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  padding: 14px;
+  background: white;
+  border: 1px solid #eae6e1;
+  border-radius: 10px;
+}
+
+.item-carrito img {
+  width: 100px;
+  height: 110px;
+  object-fit: contain;
+  background: #f3f1ee;
+  border-radius: 6px;
+}
+
+.datos-carrito h3 {
+  margin: 0 0 8px;
+}
+
+.datos-carrito p {
+  margin: 5px 0;
+  color: #666;
+  font-size: 14px;
+}
+
+.total-carrito {
+  display: flex;
+  justify-content: flex-end;
+  gap: 15px;
+  margin-top: 22px;
+  font-size: 22px;
+}
+
+/* Adaptación a móviles */
+
+@media (max-width: 750px) {
+  .productos-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 14px;
+  }
+
+  .contenedor-imagen {
+    height: 220px;
+  }
+
+  .modal-contenido {
+    grid-template-columns: 1fr;
+    gap: 18px;
+    padding: 20px;
+  }
+
+  .modal-imagen,
+  .modal-imagen img {
+    min-height: 240px;
+    max-height: 300px;
+  }
+
+  .modal-detalles {
+    padding-top: 0;
+  }
+}
+
+@media (max-width: 480px) {
+  .tienda {
+    padding: 18px 12px 35px;
+  }
+
+  .encabezado {
+    align-items: flex-start;
+  }
+
+  .encabezado h1 {
+    font-size: 25px;
+  }
+
+  .encabezado p {
+    max-width: 190px;
+    font-size: 13px;
+  }
+
+  .resumen-carrito {
+    font-size: 13px;
+  }
+
+  .productos-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .contenedor-imagen {
+    height: 280px;
+  }
+}

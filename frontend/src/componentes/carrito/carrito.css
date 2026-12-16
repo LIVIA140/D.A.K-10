@@ -1,0 +1,70 @@
+.miCarrito{
+    background-color: #1f92de;
+}
+.botonCarrito {
+  display: block;  
+  margin-left: auto;  
+  cursor: pointer;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 8px;
+  background-color: #B5E48C;
+  color: #222;
+  font-size: 16px;
+}
+
+/* Fondo oscuro que cubre toda la página */
+.carritoFondo {
+  position: fixed;
+  inset: 0;
+  background-color: rgba(0, 0, 0, 0.55);
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  z-index: 9999;
+  padding: 20px;
+  box-sizing: border-box;
+}
+
+/* Ventanita del carrito */
+.carritoCont {
+  position: relative;
+  width: 100%;
+  max-width: 450px;
+  max-height: 80vh;
+  overflow-y: auto;
+
+  background-color: white;
+  border-radius: 16px;
+  padding: 30px;
+  box-sizing: border-box;
+
+  box-shadow: 0 10px 35px rgba(0, 0, 0, 0.25);
+  animation: aparecer 0.25s ease-out;
+}
+
+/* Botón X */
+.cerrarCarrito {
+  position: absolute;
+  top: 12px;
+  right: 14px;
+
+  border: none;
+  background: transparent;
+  font-size: 22px;
+  cursor: pointer;
+}
+
+/* Animación de entrada */
+@keyframes aparecer {
+  from {
+    opacity: 0;
+    transform: scale(0.9);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}

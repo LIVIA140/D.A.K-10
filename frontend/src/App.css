@@ -1,0 +1,5 @@
+body {
+  background: linear-gradient(to right, #E8E8B0, #b49451, #695426);
+  min-height: 100vh;
+  margin: 0;
+}

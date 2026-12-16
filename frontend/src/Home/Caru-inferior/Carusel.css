@@ -1,0 +1,80 @@
+.contenedor-destacados {
+  padding: 40px 20px;
+  background: transparent;
+  text-align: center;
+}
+
+.titulo-destacados {
+  font-family: "Arial", sans-serif;
+  letter-spacing: 4px;
+  font-weight: 300;
+  color: #000000;
+  margin-bottom: 30px;
+  font-size: 2.5rem;
+}
+
+.tarjeta-carrusel {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  transition: transform 0.5s ease, opacity 0.5s ease;
+  opacity: 0.5; /* Opaco los costados */
+  transform: scale(0.85); /* Más chicos los costados */
+}
+
+/* Cuando la tarjeta se centra, Swiper le añade automáticamente esta clase */
+.swiper-slide-active .tarjeta-carrusel {
+  opacity: 1 !important;
+  transform: scale(1.05) !important; /* Crece al centro */
+}
+
+.contenedor-img-carrusel {
+  width: 100%;
+  height: 350px;
+  overflow: hidden;
+  border-radius: 40px; /* Curva idéntica a tu foto de muestra */
+  box-shadow: 0px 10px 20px rgba(0, 0, 0, 0.3);
+}
+
+.img-carrusel {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.info-carrusel {
+  margin-top: 15px;
+  color: #ffffff;
+  font-family: "Open Sans", sans-serif;
+  text-shadow: 1px 1px 4px rgba(0, 0, 0, 0.7);
+}
+
+.info-carrusel h4 {
+  font-size: 1.2rem;
+  margin: 0;
+  font-weight: 600;
+}
+
+.puni {
+  font-family: "Playwrite AU TAS", cursive;
+  font-optical-sizing: auto;
+  font-style: normal;
+  color: #000000;
+  text-align: center;
+  margin: 30px 0;
+}
+
+.info-carrusel p {
+  font-size: 1rem;
+  margin: 5px 0 0 0;
+  font-weight: 300;
+}
+
+/* Estilos para que las flechitas de control sean negras */
+.swiper-button-next,
+.swiper-button-prev {
+  color: #000000 !important;
+}
+.swiper-pagination-bullet-active {
+  background: #000000 !important;
+}
